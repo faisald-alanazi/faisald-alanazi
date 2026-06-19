@@ -1,16 +1,35 @@
-## Hi there 👋
+# Faisal Alanazi
 
-<!--
-**faisald-alanazi/faisald-alanazi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Marketing Analytics | Business Intelligence | AI Applications
 
-Here are some ideas to get you started:
+M.S. Data Analytics (4.0 GPA) from the University of La Verne with experience spanning financial analytics, marketing analytics, operations, and business intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core Skills
+
+* SQL
+* Python
+* Power BI
+* SAS
+* Machine Learning
+* Marketing Analytics
+* Business Intelligence
+* Data Visualization
+* AI Applications
+* Prompt Engineering
+* RAG Systems
+
+### Featured Projects
+
+* AI Video Marketing Research
+* University Department Budget & KPI Dashboard
+* Online Retail Management Database
+* Student Outcomes Management System
+* AI Projects & RAG Systems
+
+### Connect
+
+LinkedIn:
+https://www.linkedin.com/in/faisal-alanazi-719444386/
+
+Email:
+[faisald.alanazi@gmail.com](mailto:faisald.alanazi@gmail.com)
